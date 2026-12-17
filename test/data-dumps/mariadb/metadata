@@ -1,0 +1,511 @@
+[config]
+quote-character = BACKTICK
+
+[myloader_session_variables]
+SQL_MODE='NO_AUTO_VALUE_ON_ZERO,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION' /*!40101
+
+[`allthethings`.`aa_ia_2023_06_files`]
+real_table_name=aa_ia_2023_06_files
+rows = 1
+
+[`allthethings`.`aa_ia_2023_06_metadata`]
+real_table_name=aa_ia_2023_06_metadata
+rows = 4
+
+[`allthethings`.`aarecords_all_md5`]
+real_table_name=aarecords_all_md5
+rows = 513
+
+[`allthethings`.`aarecords_codes_airitibooks_without_id`]
+real_table_name=aarecords_codes_airitibooks_without_id
+rows = 10
+
+[`allthethings`.`aarecords_codes_bloomsbury_for_lookup`]
+real_table_name=aarecords_codes_bloomsbury_for_lookup
+rows = 5
+
+[`allthethings`.`aarecords_codes_bloomsbury_without_id`]
+real_table_name=aarecords_codes_bloomsbury_without_id
+rows = 19
+
+[`allthethings`.`aarecords_codes_cadal_ssno_for_lookup`]
+real_table_name=aarecords_codes_cadal_ssno_for_lookup
+rows = 399
+
+[`allthethings`.`aarecords_codes_cerlalc_for_lookup`]
+real_table_name=aarecords_codes_cerlalc_for_lookup
+rows = 14
+
+[`allthethings`.`aarecords_codes_cerlalc_without_id`]
+real_table_name=aarecords_codes_cerlalc_without_id
+rows = 154
+
+[`allthethings`.`aarecords_codes_chinese_architecture_for_lookup`]
+real_table_name=aarecords_codes_chinese_architecture_for_lookup
+rows = 1
+
+[`allthethings`.`aarecords_codes_chinese_architecture_without_id`]
+real_table_name=aarecords_codes_chinese_architecture_without_id
+rows = 10
+
+[`allthethings`.`aarecords_codes_czech_oo42hcks_for_lookup`]
+real_table_name=aarecords_codes_czech_oo42hcks_for_lookup
+rows = 5
+
+[`allthethings`.`aarecords_codes_czech_oo42hcks_without_id`]
+real_table_name=aarecords_codes_czech_oo42hcks_without_id
+rows = 50
+
+[`allthethings`.`aarecords_codes_duxiu_ssid_for_lookup`]
+real_table_name=aarecords_codes_duxiu_ssid_for_lookup
+rows = 876
+
+[`allthethings`.`aarecords_codes_duxiu_without_id`]
+real_table_name=aarecords_codes_duxiu_without_id
+rows = 57429
+
+[`allthethings`.`aarecords_codes_edsebk_for_lookup`]
+real_table_name=aarecords_codes_edsebk_for_lookup
+rows = 5
+
+[`allthethings`.`aarecords_codes_edsebk_without_id`]
+real_table_name=aarecords_codes_edsebk_without_id
+rows = 51
+
+[`allthethings`.`aarecords_codes_gbooks_for_lookup`]
+real_table_name=aarecords_codes_gbooks_for_lookup
+rows = 1
+
+[`allthethings`.`aarecords_codes_gbooks_without_id`]
+real_table_name=aarecords_codes_gbooks_without_id
+rows = 24
+
+[`allthethings`.`aarecords_codes_goodreads_for_lookup`]
+real_table_name=aarecords_codes_goodreads_for_lookup
+rows = 4
+
+[`allthethings`.`aarecords_codes_goodreads_without_id`]
+real_table_name=aarecords_codes_goodreads_without_id
+rows = 50
+
+[`allthethings`.`aarecords_codes_hathi_without_id`]
+real_table_name=aarecords_codes_hathi_without_id
+rows = 51
+
+[`allthethings`.`aarecords_codes_hentai_without_id`]
+real_table_name=aarecords_codes_hentai_without_id
+rows = 18
+
+[`allthethings`.`aarecords_codes_huawen_library_without_id`]
+real_table_name=aarecords_codes_huawen_library_without_id
+rows = 10
+
+[`allthethings`.`aarecords_codes_ia_without_id`]
+real_table_name=aarecords_codes_ia_without_id
+rows = 159
+
+[`allthethings`.`aarecords_codes_isbndb_for_lookup`]
+real_table_name=aarecords_codes_isbndb_for_lookup
+rows = 101
+
+[`allthethings`.`aarecords_codes_isbndb_without_id`]
+real_table_name=aarecords_codes_isbndb_without_id
+rows = 807
+
+[`allthethings`.`aarecords_codes_isbngrp_for_lookup`]
+real_table_name=aarecords_codes_isbngrp_for_lookup
+rows = 18
+
+[`allthethings`.`aarecords_codes_isbngrp_without_id`]
+real_table_name=aarecords_codes_isbngrp_without_id
+rows = 36
+
+[`allthethings`.`aarecords_codes_kulturpass_for_lookup`]
+real_table_name=aarecords_codes_kulturpass_for_lookup
+rows = 1
+
+[`allthethings`.`aarecords_codes_kulturpass_without_id`]
+real_table_name=aarecords_codes_kulturpass_without_id
+rows = 9
+
+[`allthethings`.`aarecords_codes_libby_for_lookup`]
+real_table_name=aarecords_codes_libby_for_lookup
+rows = 2
+
+[`allthethings`.`aarecords_codes_libby_without_id`]
+real_table_name=aarecords_codes_libby_without_id
+rows = 46
+
+[`allthethings`.`aarecords_codes_magzdb_without_id`]
+real_table_name=aarecords_codes_magzdb_without_id
+rows = 188
+
+[`allthethings`.`aarecords_codes_main_without_id`]
+real_table_name=aarecords_codes_main_without_id
+rows = 8655
+
+[`allthethings`.`aarecords_codes_motw_for_lookup`]
+real_table_name=aarecords_codes_motw_for_lookup
+rows = 3
+
+[`allthethings`.`aarecords_codes_motw_without_id`]
+real_table_name=aarecords_codes_motw_without_id
+rows = 24
+
+[`allthethings`.`aarecords_codes_nexusstc_without_id`]
+real_table_name=aarecords_codes_nexusstc_without_id
+rows = 266
+
+[`allthethings`.`aarecords_codes_oclc_for_lookup`]
+real_table_name=aarecords_codes_oclc_for_lookup
+rows = 43
+
+[`allthethings`.`aarecords_codes_oclc_library_without_id`]
+real_table_name=aarecords_codes_oclc_library_without_id
+rows = 80
+
+[`allthethings`.`aarecords_codes_oclc_without_id`]
+real_table_name=aarecords_codes_oclc_without_id
+rows = 24299
+
+[`allthethings`.`aarecords_codes_ol_for_lookup`]
+real_table_name=aarecords_codes_ol_for_lookup
+rows = 112
+
+[`allthethings`.`aarecords_codes_ol_without_id`]
+real_table_name=aarecords_codes_ol_without_id
+rows = 1323
+
+[`allthethings`.`aarecords_codes_prefixes`]
+real_table_name=aarecords_codes_prefixes
+rows = 185
+
+[`allthethings`.`aarecords_codes_ptpress_for_lookup`]
+real_table_name=aarecords_codes_ptpress_for_lookup
+rows = 1
+
+[`allthethings`.`aarecords_codes_ptpress_without_id`]
+real_table_name=aarecords_codes_ptpress_without_id
+rows = 19
+
+[`allthethings`.`aarecords_codes_rgb_for_lookup`]
+real_table_name=aarecords_codes_rgb_for_lookup
+rows = 2
+
+[`allthethings`.`aarecords_codes_rgb_without_id`]
+real_table_name=aarecords_codes_rgb_without_id
+rows = 70
+
+[`allthethings`.`aarecords_codes_sciencereading_without_id`]
+real_table_name=aarecords_codes_sciencereading_without_id
+rows = 12
+
+[`allthethings`.`aarecords_codes_shukui_without_id`]
+real_table_name=aarecords_codes_shukui_without_id
+rows = 12
+
+[`allthethings`.`aarecords_codes_sklib_without_id`]
+real_table_name=aarecords_codes_sklib_without_id
+rows = 12
+
+[`allthethings`.`aarecords_codes_trantor_for_lookup`]
+real_table_name=aarecords_codes_trantor_for_lookup
+rows = 4
+
+[`allthethings`.`aarecords_codes_trantor_without_id`]
+real_table_name=aarecords_codes_trantor_without_id
+rows = 31
+
+[`allthethings`.`aarecords_codes_twlibrary_without_id`]
+real_table_name=aarecords_codes_twlibrary_without_id
+rows = 13
+
+[`allthethings`.`aarecords_codes_wanfang_for_lookup`]
+real_table_name=aarecords_codes_wanfang_for_lookup
+rows = 2
+
+[`allthethings`.`aarecords_codes_wanfang_without_id`]
+real_table_name=aarecords_codes_wanfang_without_id
+rows = 22
+
+[`allthethings`.`aarecords_codes_zhizhen_for_lookup`]
+real_table_name=aarecords_codes_zhizhen_for_lookup
+rows = 6
+
+[`allthethings`.`aarecords_codes_zhizhen_without_id`]
+real_table_name=aarecords_codes_zhizhen_without_id
+rows = 129
+
+[`allthethings`.`aarecords_codes_zjjd_for_lookup`]
+real_table_name=aarecords_codes_zjjd_for_lookup
+rows = 3
+
+[`allthethings`.`aarecords_codes_zjjd_without_id`]
+real_table_name=aarecords_codes_zjjd_without_id
+rows = 33
+
+[`allthethings`.`aarecords_codes`]
+real_table_name=aarecords_codes
+rows = 94121
+
+[`allthethings`.`annas_archive_meta__aacid__airitibooks_records`]
+real_table_name=annas_archive_meta__aacid__airitibooks_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__bloomsbury_records`]
+real_table_name=annas_archive_meta__aacid__bloomsbury_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__cerlalc_records`]
+real_table_name=annas_archive_meta__aacid__cerlalc_records
+rows = 16
+
+[`allthethings`.`annas_archive_meta__aacid__chinese_architecture_records`]
+real_table_name=annas_archive_meta__aacid__chinese_architecture_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__czech_oo42hcks_records`]
+real_table_name=annas_archive_meta__aacid__czech_oo42hcks_records
+rows = 6
+
+[`allthethings`.`annas_archive_meta__aacid__duxiu_files`]
+real_table_name=annas_archive_meta__aacid__duxiu_files
+rows = 11
+
+[`allthethings`.`annas_archive_meta__aacid__duxiu_records`]
+real_table_name=annas_archive_meta__aacid__duxiu_records
+rows = 8574
+
+[`allthethings`.`annas_archive_meta__aacid__ebscohost_records`]
+real_table_name=annas_archive_meta__aacid__ebscohost_records
+rows = 3
+
+[`allthethings`.`annas_archive_meta__aacid__gbooks_records`]
+real_table_name=annas_archive_meta__aacid__gbooks_records
+rows = 3
+
+[`allthethings`.`annas_archive_meta__aacid__goodreads_records`]
+real_table_name=annas_archive_meta__aacid__goodreads_records
+rows = 5
+
+[`allthethings`.`annas_archive_meta__aacid__hathitrust_files`]
+real_table_name=annas_archive_meta__aacid__hathitrust_files
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__hathitrust_records`]
+real_table_name=annas_archive_meta__aacid__hathitrust_records
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__hentai_records`]
+real_table_name=annas_archive_meta__aacid__hentai_records
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__huawen_library_records`]
+real_table_name=annas_archive_meta__aacid__huawen_library_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__ia2_acsmpdf_files`]
+real_table_name=annas_archive_meta__aacid__ia2_acsmpdf_files
+rows = 4
+
+[`allthethings`.`annas_archive_meta__aacid__ia2_records`]
+real_table_name=annas_archive_meta__aacid__ia2_records
+rows = 8
+
+[`allthethings`.`annas_archive_meta__aacid__isbngrp_records`]
+real_table_name=annas_archive_meta__aacid__isbngrp_records
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__kulturpass_records`]
+real_table_name=annas_archive_meta__aacid__kulturpass_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__libby_records`]
+real_table_name=annas_archive_meta__aacid__libby_records
+rows = 5
+
+[`allthethings`.`annas_archive_meta__aacid__magzdb_records__multiple_md5`]
+real_table_name=annas_archive_meta__aacid__magzdb_records__multiple_md5
+rows = 16
+
+[`allthethings`.`annas_archive_meta__aacid__magzdb_records`]
+real_table_name=annas_archive_meta__aacid__magzdb_records
+rows = 20
+
+[`allthethings`.`annas_archive_meta__aacid__motw_records`]
+real_table_name=annas_archive_meta__aacid__motw_records
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__nexusstc_records__multiple_md5`]
+real_table_name=annas_archive_meta__aacid__nexusstc_records__multiple_md5
+rows = 10
+
+[`allthethings`.`annas_archive_meta__aacid__nexusstc_records`]
+real_table_name=annas_archive_meta__aacid__nexusstc_records
+rows = 16
+
+[`allthethings`.`annas_archive_meta__aacid__openlib_links`]
+real_table_name=annas_archive_meta__aacid__openlib_links
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__ptpress_records`]
+real_table_name=annas_archive_meta__aacid__ptpress_records
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__rgb_records`]
+real_table_name=annas_archive_meta__aacid__rgb_records
+rows = 6
+
+[`allthethings`.`annas_archive_meta__aacid__sciencereading_records`]
+real_table_name=annas_archive_meta__aacid__sciencereading_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__shukui_records`]
+real_table_name=annas_archive_meta__aacid__shukui_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__sklib_records`]
+real_table_name=annas_archive_meta__aacid__sklib_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__trantor_records`]
+real_table_name=annas_archive_meta__aacid__trantor_records
+rows = 3
+
+[`allthethings`.`annas_archive_meta__aacid__twlibrary_records`]
+real_table_name=annas_archive_meta__aacid__twlibrary_records
+rows = 1
+
+[`allthethings`.`annas_archive_meta__aacid__upload_files`]
+real_table_name=annas_archive_meta__aacid__upload_files
+rows = 56
+
+[`allthethings`.`annas_archive_meta__aacid__upload_records`]
+real_table_name=annas_archive_meta__aacid__upload_records
+rows = 65
+
+[`allthethings`.`annas_archive_meta__aacid__wanfang_records`]
+real_table_name=annas_archive_meta__aacid__wanfang_records
+rows = 2
+
+[`allthethings`.`annas_archive_meta__aacid__worldcat__edition_cluster_pairs`]
+real_table_name=annas_archive_meta__aacid__worldcat__edition_cluster_pairs
+rows = 132
+
+[`allthethings`.`annas_archive_meta__aacid__zjjd_records`]
+real_table_name=annas_archive_meta__aacid__zjjd_records
+rows = 3
+
+[`allthethings`.`annas_archive_meta__aacid__zlib3_files`]
+real_table_name=annas_archive_meta__aacid__zlib3_files
+rows = 7
+
+[`allthethings`.`annas_archive_meta__aacid__zlib3_records`]
+real_table_name=annas_archive_meta__aacid__zlib3_records
+rows = 221
+
+[`allthethings`.`annas_archive_meta_aac_filenames`]
+real_table_name=annas_archive_meta_aac_filenames
+rows = 38
+
+[`allthethings`.`computed_all_md5s`]
+real_table_name=computed_all_md5s
+rows = 513
+
+[`allthethings`.`isbndb_isbns`]
+real_table_name=isbndb_isbns
+rows = 101
+
+[`allthethings`.`libgenli_editions_add_descr`]
+real_table_name=libgenli_editions_add_descr
+rows = 100
+
+[`allthethings`.`libgenli_editions_to_files`]
+real_table_name=libgenli_editions_to_files
+rows = 101
+
+[`allthethings`.`libgenli_editions`]
+real_table_name=libgenli_editions
+rows = 100
+
+[`allthethings`.`libgenli_elem_descr`]
+real_table_name=libgenli_elem_descr
+rows = 100
+
+[`allthethings`.`libgenli_files_add_descr`]
+real_table_name=libgenli_files_add_descr
+rows = 100
+
+[`allthethings`.`libgenli_files`]
+real_table_name=libgenli_files
+rows = 102
+
+[`allthethings`.`libgenli_publishers`]
+real_table_name=libgenli_publishers
+rows = 100
+
+[`allthethings`.`libgenli_series_add_descr`]
+real_table_name=libgenli_series_add_descr
+rows = 100
+
+[`allthethings`.`libgenli_series`]
+real_table_name=libgenli_series
+rows = 100
+
+[`allthethings`.`libgenrs_description`]
+real_table_name=libgenrs_description
+rows = 100
+
+[`allthethings`.`libgenrs_fiction_description`]
+real_table_name=libgenrs_fiction_description
+rows = 100
+
+[`allthethings`.`libgenrs_fiction_hashes`]
+real_table_name=libgenrs_fiction_hashes
+rows = 100
+
+[`allthethings`.`libgenrs_fiction`]
+real_table_name=libgenrs_fiction
+rows = 100
+
+[`allthethings`.`libgenrs_hashes`]
+real_table_name=libgenrs_hashes
+rows = 100
+
+[`allthethings`.`libgenrs_topics`]
+real_table_name=libgenrs_topics
+rows = 100
+
+[`allthethings`.`libgenrs_updated`]
+real_table_name=libgenrs_updated
+rows = 101
+
+[`allthethings`.`nexusstc_cid_only`]
+real_table_name=nexusstc_cid_only
+rows = 2
+
+[`allthethings`.`ol_base`]
+real_table_name=ol_base
+rows = 128
+
+[`allthethings`.`scihub_dois`]
+real_table_name=scihub_dois
+rows = 27
+
+[`allthethings`.`smallstats_json`]
+real_table_name=smallstats_json
+rows = 1
+
+[`allthethings`.`torrents_json`]
+real_table_name=torrents_json
+rows = 1
+
+[`allthethings`.`zlib_book`]
+real_table_name=zlib_book
+rows = 100
+
+[`allthethings`.`zlib_isbn`]
+real_table_name=zlib_isbn
+rows = 100
+[config]
+max-statement-size = 2445883
